@@ -1,213 +1,220 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GuardianPro - Sistema de Gestión de Seguridad Privada</title>
+    <!-- Bootstrap mediante CDN y estilos propios -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Encabezado principal -->
-    <header>
-        <h1>GuardianPro - Sistema de Gestión de Seguridad Privada</h1>
-        <p>Plataforma digital para gestionar rondas, turnos, reportes y evidencias de seguridad.</p>
+    <!-- Encabezado y menú responsivo -->
+    <header class="encabezado">
+        <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#inicio">Guardian<span>Pro</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
     </header>
 
-    <!-- Menú de navegación -->
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#quienes-somos">Quiénes Somos</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
-
-    <!-- Contenido principal -->
     <main>
-
-        <!-- Sección Inicio -->
-        <section id="inicio">
-            <h2>Inicio</h2>
-
-            <p>
-                Bienvenidos a GuardianPro, un proyecto tecnológico
-                orientado a facilitar y modernizar la gestión de las
-                actividades administrativas y operativas de las
-                empresas de seguridad privada mediante una aplicación web.
-            </p>
+        <!-- Inicio -->
+        <section id="inicio" class="portada text-center">
+            <div class="container">
+                <p class="etiqueta">Inicio | Proyecto integrador UEA</p>
+                <h1>GuardianPro - Sistema de Gestión de Seguridad Privada</h1>
+                <p class="lead">Plataforma digital para gestionar rondas, turnos, reportes y evidencias de seguridad.</p>
+                <p class="introduccion">Bienvenidos a GuardianPro, un proyecto tecnológico orientado a facilitar y modernizar la gestión de las actividades administrativas y operativas de las empresas de seguridad privada mediante una aplicación web.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                    <a href="#servicios" class="btn btn-dorado">Conocer servicios</a>
+                    <a href="#contacto" class="btn btn-outline-light">Contacto</a>
+                </div>
+            </div>
         </section>
 
-        <!-- Sección Quiénes Somos -->
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-
-            <article>
-                <h3>Nuestro proyecto</h3>
-
-                <p>
-                    GuardianPro es un proyecto tecnológico desarrollado
-                    por estudiantes de la carrera de Tecnologías de la
-                    Información de la Universidad Estatal Amazónica.
-                    Su propósito es facilitar y modernizar la gestión
-                    de los servicios de seguridad privada mediante una
-                    plataforma web que permita organizar las actividades
-                    diarias de los agentes de seguridad y sus supervisores.
-                </p>
-
-                <p>
-                    Esta iniciativa surge de la necesidad de reducir el
-                    uso de registros manuales y mejorar el control de
-                    las rondas de vigilancia, los turnos laborales,
-                    las novedades y las evidencias fotográficas.
-                    El sistema busca centralizar la información,
-                    facilitar la comunicación y optimizar los
-                    procesos de supervisión.
-                </p>
-
-                <p>
-                    Nuestro objetivo es desarrollar una herramienta
-                    tecnológica accesible, segura y fácil de utilizar,
-                    que contribuya a mejorar la eficiencia operativa
-                    de las empresas de seguridad privada.
-                    GuardianPro será desarrollado progresivamente,
-                    aplicando los conocimientos adquiridos durante
-                    nuestra formación universitaria.
-                </p>
-            </article>
-
-            <!-- Imagen del proyecto -->
-            <img src="img/guardianpro.png"
-                 alt="Imagen representativa del sistema GuardianPro"
-                 width="350">
-
+        <!-- Quiénes Somos: texto e imagen en columnas responsivas -->
+        <section id="quienes-somos" class="seccion">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Quiénes Somos</h2>
+                <div class="row align-items-center g-4">
+                    <article class="col-12 col-lg-7">
+                        <h3>Nuestro proyecto</h3>
+                        <p>GuardianPro es un proyecto tecnológico desarrollado por estudiantes de la carrera de Tecnologías de la Información de la Universidad Estatal Amazónica. Su propósito es facilitar y modernizar la gestión de los servicios de seguridad privada mediante una plataforma web que permita organizar las actividades diarias de los agentes de seguridad y sus supervisores.</p>
+                        <p>Esta iniciativa surge de la necesidad de reducir el uso de registros manuales y mejorar el control de las rondas de vigilancia, los turnos laborales, las novedades y las evidencias fotográficas. El sistema busca centralizar la información, facilitar la comunicación y optimizar los procesos de supervisión.</p>
+                        <p>Nuestro objetivo es desarrollar una herramienta tecnológica accesible, segura y fácil de utilizar, que contribuya a mejorar la eficiencia operativa de las empresas de seguridad privada. GuardianPro será desarrollado progresivamente, aplicando los conocimientos adquiridos durante nuestra formación universitaria.</p>
+                    </article>
+                    <div class="col-12 col-lg-5 text-center">
+                        <img src="img/guardianpro.png" class="img-fluid imagen-proyecto" alt="Imagen representativa del sistema GuardianPro" loading="lazy">
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <!-- Sección Servicios -->
-        <section id="servicios">
-            <h2>Servicios</h2>
+        <!-- Servicios: una, dos o tres columnas según la pantalla -->
+        <section id="servicios" class="seccion fondo-claro">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Servicios</h2>
+                <p class="text-center mb-4">GuardianPro contempla el desarrollo de las siguientes funcionalidades tecnológicas:</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Gestión de agentes de seguridad</h3>
+                            <p class="card-text">Organización de la información del personal de seguridad.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Administración de turnos laborales</h3>
+                            <p class="card-text">Planificación y control de los horarios de trabajo.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Control de rondas de vigilancia</h3>
+                            <p class="card-text">Registro de los recorridos y puntos de vigilancia.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Generación de reportes digitales</h3>
+                            <p class="card-text">Organización de los reportes de las actividades diarias.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Registro de evidencias fotográficas</h3>
+                            <p class="card-text">Documentación visual de las actividades de seguridad.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Registro de incidentes y novedades</h3>
+                            <p class="card-text">Documentación de los acontecimientos durante el servicio.</p>
+                        </div></div>
+                    </article>
+                    <article class="col">
+                        <div class="card tarjeta-servicio h-100"><div class="card-body p-3">
+                            <h3 class="card-title h5">Supervisión de actividades de vigilancia</h3>
+                            <p class="card-text">Seguimiento de las actividades del personal de seguridad.</p>
+                        </div></div>
+                    </article>
+                </div>
 
-            <p>
-                GuardianPro contempla el desarrollo de las siguientes
-                funcionalidades tecnológicas:
-            </p>
-
-            <ul>
-                <li>Gestión de agentes de seguridad.</li>
-                <li>Administración de turnos laborales.</li>
-                <li>Control de rondas de vigilancia.</li>
-                <li>Generación de reportes digitales.</li>
-                <li>Registro de evidencias fotográficas.</li>
-                <li>Registro de incidentes y novedades.</li>
-                <li>Supervisión de actividades de vigilancia.</li>
-            </ul>
-
-            <!-- Video de YouTube -->
-            <h3>Tecnología aplicada a la seguridad privada</h3>
-
-            <p>
-                El siguiente video de Delthac 1 Seguridad presenta
-                un ejemplo referencial del uso de la aplicación
-                VigiControl para el control digital de rondas de
-                vigilancia. Es un recurso externo relacionado con
-                la temática de nuestro proyecto.
-            </p>
-
-            <iframe
-                width="560"
-                height="315"
-                src="https://www.youtube.com/embed/FEoCJO5aelk"
-                title="Tutorial sobre el control digital de rondas de vigilancia"
-                allowfullscreen>
-            </iframe>
-
+                <!-- Video referencial conservado de la Semana 3 -->
+                <article class="video-referencia mt-5 mx-auto">
+                    <h3>Tecnología aplicada a la seguridad privada</h3>
+                    <p>El siguiente video de Delthac 1 Seguridad presenta un ejemplo referencial del uso de la aplicación VigiControl para el control digital de rondas de vigilancia. Es un recurso externo relacionado con la temática de nuestro proyecto.</p>
+                    <div class="ratio ratio-16x9 video-contenedor">
+                        <iframe src="https://www.youtube.com/embed/FEoCJO5aelk" title="Tutorial sobre el control digital de rondas de vigilancia" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <!-- Sección Contacto -->
-        <section id="contacto">
-            <h2>Contacto</h2>
-
-            <p>
-                Los siguientes datos son demostrativos y corresponden
-                a un proyecto académico en desarrollo.
-            </p>
-
-            <p>
-                <strong>Correo electrónico:</strong>
-                contacto@guardianpro.example
-            </p>
-
-            <p>
-                <strong>Teléfono:</strong>
-                +593 00 000 0000
-            </p>
-
-            <p>
-                <strong>Dirección:</strong>
-                Puyo, Pastaza, Ecuador.
-            </p>
-
-            <h3>Redes sociales</h3>
-
-            <p>
-                Enlaces referenciales. GuardianPro todavía no
-                dispone de perfiles oficiales.
-            </p>
-
-            <ul>
-                <li>
-                    <a href="https://www.facebook.com/">
-                        Facebook
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.instagram.com/">
-                        Instagram
-                    </a>
-                </li>
-            </ul>
-
+        <!-- Contacto: datos anteriores y formulario demostrativo -->
+        <section id="contacto" class="seccion">
+            <div class="container">
+                <h2 class="titulo-seccion text-center">Contacto</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-lg-5">
+                        <div class="panel-contacto h-100 p-3 p-md-4">
+                            <h3>Datos de contacto</h3>
+                            <p>Los siguientes datos son demostrativos y corresponden a un proyecto académico en desarrollo.</p>
+                            <p class="correo"><strong>Correo electrónico:</strong> contacto@guardianpro.example</p>
+                            <p><strong>Teléfono:</strong> +593 00 000 0000</p>
+                            <p><strong>Dirección:</strong> Puyo, Pastaza, Ecuador.</p>
+                            <h3 class="h5 mt-4">Redes sociales</h3>
+                            <p>Enlaces referenciales. GuardianPro todavía no dispone de perfiles oficiales.</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <a class="btn btn-outline-primary" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                                <a class="btn btn-outline-primary" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                                <a class="btn btn-outline-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Puyo%2C%20Pastaza%2C%20Ecuador" target="_blank" rel="noopener noreferrer">Ver ubicación referencial</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-7">
+                        <div class="panel-contacto p-3 p-md-4">
+                            <h3>Formulario de contacto</h3>
+                            <p id="avisoFormulario" class="texto-secundario">Formulario demostrativo: no envía ni almacena mensajes. Todos los campos son obligatorios.</p>
+                            <form id="formularioContacto" aria-describedby="avisoFormulario">
+                                <!-- Sin atributos name: no se transmiten datos personales. -->
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="nombre" class="form-label">Nombre</label>
+                                        <input type="text" class="form-control" id="nombre" autocomplete="name" required maxlength="100">
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="correo" class="form-label">Correo electrónico</label>
+                                        <input type="email" class="form-control" id="correo" autocomplete="email" required maxlength="150">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="asunto" class="form-label">Asunto</label>
+                                        <input type="text" class="form-control" id="asunto" required maxlength="150">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="mensaje" class="form-label">Mensaje</label>
+                                        <textarea class="form-control" id="mensaje" rows="4" required maxlength="1000"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-institucional">Validar mensaje</button>
+                                    </div>
+                                </div>
+                                <p id="estadoFormulario" class="mt-3 mb-0 text-success" role="status" aria-live="polite"></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-
     </main>
 
     <!-- Información complementaria -->
-    <aside>
-        <h2>Información adicional</h2>
-
-        <p>
-            GuardianPro es un proyecto académico en desarrollo
-            que busca contribuir a la transformación digital
-            de las empresas de seguridad privada.
-        </p>
-
-        <p>
-            El sistema está planteado para facilitar el registro
-            y la supervisión de actividades de vigilancia durante
-            las 24 horas del día.
-        </p>
+    <aside class="fondo-claro py-4" aria-labelledby="tituloAdicional">
+        <div class="container">
+            <div class="informacion-adicional p-3 m-3">
+                <h2 id="tituloAdicional" class="h4">Información adicional</h2>
+                <p>GuardianPro es un proyecto académico en desarrollo que busca contribuir a la transformación digital de las empresas de seguridad privada.</p>
+                <p class="mb-0">El sistema está planteado para facilitar el registro y la supervisión de actividades de vigilancia durante las 24 horas del día.</p>
+            </div>
+        </div>
     </aside>
 
-    <!-- Pie de página -->
-    <footer>
-
-        <p>Desarrollado por:</p>
-
-        <p>Jorge Sánchez</p>
-        <p>Estefanía Narváez</p>
-        <p>Freddy Flores</p>
-
-        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
-
-        <p>Universidad Estatal Amazónica</p>
-
-        <p>Año: 2026</p>
-
+    <!-- Pie de página: integrantes originales -->
+    <footer class="pie-pagina text-center py-4">
+        <div class="container">
+            <p class="fw-bold mb-2">Desarrollado por:</p>
+            <p class="mb-1">Jorge Sánchez · Estefanía Narváez · Freddy Flores</p>
+            <p class="mb-1">Asignatura: Desarrollo de Aplicaciones Web</p>
+            <p class="mb-1">Universidad Estatal Amazónica</p>
+            <p class="mb-0">Año: 2026</p>
+        </div>
     </footer>
 
+    <!-- JavaScript de Bootstrap para el menú desplegable -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+        // Validación demostrativa: evita el envío real del formulario.
+        const formulario = document.getElementById('formularioContacto');
+        const estado = document.getElementById('estadoFormulario');
+        formulario.addEventListener('submit', function (evento) {
+            evento.preventDefault();
+            estado.textContent = 'Campos validados correctamente. No se ha enviado ningún mensaje.';
+        });
+        formulario.addEventListener('input', function () {
+            estado.textContent = '';
+        });
+    </script>
 </body>
-
 </html>

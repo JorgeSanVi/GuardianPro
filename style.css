@@ -1,0 +1,115 @@
+/* Colores y tipografía institucionales */
+:root {
+    --azul-oscuro: #0f172a;
+    --azul-institucional: #1e3a8a;
+    --dorado: #f59e0b;
+    --fondo-claro: #f1f5f9;
+    --texto: #334155;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background-color: #ffffff;
+    line-height: 1.65;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+h2, h3 { color: var(--azul-institucional); }
+
+/* Menú de navegación */
+.encabezado {
+    background-color: var(--azul-oscuro);
+    border-bottom: 3px solid var(--dorado);
+}
+
+.navbar { padding: 1rem 0; }
+.navbar-brand { font-size: 1.45rem; letter-spacing: .025em; }
+.navbar-brand span { color: var(--dorado); }
+.navbar .nav-link { color: #e2e8f0; padding: .65rem .9rem; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: var(--dorado); }
+
+/* Sección de inicio */
+.portada {
+    background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-institucional));
+    color: #ffffff;
+    padding: 4.5rem 0;
+}
+
+.portada h1 { max-width: 880px; margin: 0 auto 1.1rem; font-size: clamp(1.9rem, 4vw, 3rem); }
+.etiqueta { color: #fbbf24; font-size: .9rem; font-weight: bold; letter-spacing: .04em; }
+.introduccion { max-width: 760px; margin: 1rem auto; }
+
+/* Botones personalizados */
+.btn { border-radius: .45rem; font-weight: 600; }
+.btn-dorado { background-color: var(--dorado); color: var(--azul-oscuro); border: 1px solid var(--dorado); }
+.btn-dorado:hover, .btn-dorado:focus { background-color: #fbbf24; color: var(--azul-oscuro); border-color: #fbbf24; }
+.btn-institucional { background-color: var(--azul-institucional); color: #ffffff; border: 1px solid var(--azul-institucional); }
+.btn-institucional:hover, .btn-institucional:focus { background-color: var(--azul-oscuro); color: #ffffff; border-color: var(--azul-oscuro); }
+:focus-visible { outline: 3px solid #b45309; outline-offset: 3px; }
+.portada :focus-visible, .encabezado :focus-visible { outline-color: #fbbf24; }
+
+/* Secciones e imagen */
+.seccion { padding: 3.5rem 0; }
+.fondo-claro { background-color: var(--fondo-claro); }
+.titulo-seccion { margin-bottom: 2rem; }
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 3px;
+    margin: .75rem auto 0;
+    background-color: var(--dorado);
+}
+.imagen-proyecto { border-radius: .75rem; box-shadow: 0 6px 18px rgba(15, 23, 42, .16); max-width: 100%; height: auto; }
+
+/* Tarjetas de servicios */
+.tarjeta-servicio {
+    border: 1px solid #dbe3ec;
+    border-top: 3px solid var(--azul-institucional);
+    border-radius: .65rem;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, .08);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.tarjeta-servicio:hover { transform: translateY(-3px); box-shadow: 0 7px 16px rgba(15, 23, 42, .13); }
+.tarjeta-servicio .card-title { color: var(--azul-institucional); }
+.tarjeta-servicio .card-text { color: var(--texto); }
+.video-referencia { max-width: 800px; }
+.video-contenedor { overflow: hidden; border-radius: .65rem; box-shadow: 0 4px 14px rgba(15, 23, 42, .15); background: var(--azul-oscuro); }
+
+/* Contacto y formulario */
+.panel-contacto {
+    border: 1px solid #dbe3ec;
+    border-radius: .65rem;
+    background-color: #ffffff;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, .08);
+}
+.panel-contacto h3 { margin-bottom: 1rem; }
+.correo { overflow-wrap: anywhere; }
+.texto-secundario { font-size: .95rem; color: #475569; }
+.form-label { font-weight: 600; }
+.form-control { border-color: #94a3b8; }
+.form-control:focus { border-color: var(--azul-institucional); box-shadow: 0 0 0 .2rem rgba(30, 58, 138, .15); }
+.informacion-adicional { border-left: 4px solid var(--dorado); background-color: #ffffff; border-radius: .35rem; }
+.pie-pagina { background-color: var(--azul-oscuro); color: #e2e8f0; border-top: 3px solid var(--dorado); }
+
+/* Media query personalizada para pantallas pequeñas */
+@media (max-width: 600px) {
+    .portada { padding: 2.75rem 0; }
+    .portada h1 { font-size: 1.85rem; }
+    .portada .lead { font-size: 1.05rem; }
+    .seccion { padding: 2rem 0; }
+    .titulo-seccion { margin-bottom: 1.4rem; }
+    .portada .btn { width: 100%; max-width: 320px; }
+}
+
+/* Respeta la preferencia de reducir movimiento. */
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta-servicio { transition: none; }
+    .tarjeta-servicio:hover { transform: none; }
+}
